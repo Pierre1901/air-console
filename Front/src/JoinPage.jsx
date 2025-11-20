@@ -84,7 +84,7 @@ export default function JoinPage() {
 
                     <button
                         className="mt-6 bg-green-600 hover:bg-purple-600 px-4 py-2 rounded font-bold"
-                        onClick={() => navigate(`/home/${code}`)}
+                        onClick={() => navigate(`/controller/${code}`)}
                     >
                         Revenir à la page
                     </button>

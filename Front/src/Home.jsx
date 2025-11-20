@@ -53,7 +53,7 @@ export default function Home() {
             <div className="mt-6">
             <button
                 className="bg-green-600 hover:bg-purple-600 px-10 py-2 rounded font-bold"
-                onClick={() => navigate("/gamepage")}
+                onClick={() => navigate(`/gamepage/${code}`)}
             >
                 Jouer
             </button>

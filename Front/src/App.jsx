@@ -15,8 +15,8 @@ export default function App() {
                 <Route path="/home/:code" element={<Home />} />
 
                 <Route path="/hub" element={<Hub />} />
-                <Route path="/controller" element={<Controller />} />
-                <Route path="/gamepage" element={<GamePage />} />
+                <Route path="/controller/:code" element={<Controller />} />
+                <Route path="/gamepage/:code" element={<GamePage />} />
                 <Route path="/join" element={<JoinPage />} />
             </Routes>
         </Router>

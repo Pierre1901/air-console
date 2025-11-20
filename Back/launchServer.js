@@ -71,6 +71,9 @@ io.on('connection', (socket) => {
         }));
         io.to(code).emit('update-players', formatted);
     });
+    socket.on("controller-action", ({ code, action }) => {
+        io.to(code).emit("controller-action", { action });
+    });
 
 });
 
